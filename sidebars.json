@@ -208,17 +208,17 @@
     },
     {
       "type": "category",
-      "label": "AI Workspace",
+      "label": "Agent Control Plane",
       "items": [
         {
           "type": "doc",
-          "id": "ai-workspace/extend-your-gateway-with-ai-workspace",
-          "label": "Extend Your Gateway with AI Workspace"
+          "id": "agent-control-plane/extend-your-gateway-with-agent-control-plane",
+          "label": "Extend Your Gateway with Agent Control Plane"
         },
         {
           "type": "doc",
-          "id": "ai-workspace/connect-the-gateway",
-          "label": "Connect the Gateway to AI Workspace"
+          "id": "agent-control-plane/connect-the-gateway",
+          "label": "Connect the Gateway to Agent Control Plane"
         }
       ]
     },
@@ -337,7 +337,7 @@
             {
               "type": "doc",
               "id": "setup-and-deployment/production-deployment/control-plane-connection",
-              "label": "Connect to AI Workspace"
+              "label": "Connect to Agent Control Plane"
             }
           ]
         },
