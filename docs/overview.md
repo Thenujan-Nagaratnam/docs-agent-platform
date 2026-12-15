@@ -18,7 +18,7 @@ Run the AI Gateway when AI traffic needs the controls you already apply to your 
 - Expose MCP servers through a central gateway, and apply authentication and access control to MCP traffic. See [MCP proxy](gateway-artifacts/mcp-proxy.md).
 - Give an A2A agent one governed address, serve its Agent Card from the gateway, and apply policies to individual A2A operations. See [Agent governance](agent-governance/index.md).
 - Collect logs, traces, and analytics for the traffic the gateway handles. See [Gateway logs](logging-and-tracing/gateway-logs.md).
-- Run the gateway on its own, or register it with AI Workspace to govern the gateways across your organization. See [Connect to AI Workspace](setup-and-deployment/production-deployment/control-plane-connection.md).
+- Run the gateway on its own, or register it with Agent Control Plane to govern the gateways across your organization. See [Connect to Agent Control Plane](setup-and-deployment/production-deployment/control-plane-connection.md).
 
 ## Who it is for
 
@@ -29,7 +29,7 @@ Two roles share the gateway. A platform administrator configures LLM providers, 
 You can run the AI Gateway in two ways:
 
 - **Standalone:** You configure LLM providers, LLM proxies, and MCP proxies through YAML files or the gateway's REST API. The gateway doesn't need a control plane.
-- **Connected to AI Workspace:** The gateway still runs in your infrastructure, and you manage its artifacts from AI Workspace. AI Workspace runs either in API Platform Cloud or on your infrastructure. To connect to AI Workspace in API Platform Cloud, follow the [AI Gateway LLM quick start guide in API Platform Cloud](https://wso2.com/api-platform/docs/cloud/ai-gateway/llm/quick-start-guide/). For a self-hosted AI Workspace, see [Connect to AI Workspace](setup-and-deployment/production-deployment/control-plane-connection.md).
+- **Connected to Agent Control Plane:** The gateway still runs in your infrastructure, and you manage its artifacts from Agent Control Plane. Agent Control Plane runs either in API Platform Cloud or on your infrastructure. To connect to Agent Control Plane in API Platform Cloud, follow the [AI Gateway LLM quick start guide in API Platform Cloud](https://wso2.com/api-platform/docs/cloud/ai-gateway/llm/quick-start-guide/). For a self-hosted Agent Control Plane, see [Connect to Agent Control Plane](setup-and-deployment/production-deployment/control-plane-connection.md).
 
 ## Where to go next
 
