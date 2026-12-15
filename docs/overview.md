@@ -18,7 +18,7 @@ Run the AI Gateway when AI traffic needs the controls you already apply to your 
 - Expose MCP servers through a central gateway, and apply authentication and access control to MCP traffic. See [MCP proxy](gateway-artifacts/mcp-proxy.md).
 - Give an A2A agent one governed address, serve its Agent Card from the gateway, and apply policies to individual A2A operations. See [Agent governance](agent-governance/index.md).
 - Collect logs, traces, and analytics for the traffic the gateway handles. See [Gateway logs](logging-and-tracing/gateway-logs.md).
-- Run the gateway on its own, or register it with AI Workspace to govern the gateways across your organization. See [Connect to AI Workspace](setup-and-deployment/production-deployment/control-plane-connection.md).
+- Run the gateway on its own, or register it with Agent Control Plane to govern the gateways across your organization. See [Connect to Agent Control Plane](setup-and-deployment/production-deployment/control-plane-connection.md).
 
 ## Who it is for
 

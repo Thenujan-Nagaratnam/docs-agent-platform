@@ -78,9 +78,9 @@ To test MCP traffic routing through the gateway, add the following URL to your M
 http://localhost:8080/everything/mcp
 ```
 
-## View the MCP proxy in AI Workspace
+## View the MCP proxy in Agent Control Plane
 
-The gateway syncs the artifacts you deploy on it up to [AI Workspace](https://wso2.com/agent-platform/docs/ai-workspace/next/overview/), the control plane for AI traffic across your organization. The `everything-mcp-v1.0` proxy you deployed above appears there without being re-declared, in the `default` project named in its `project-id` annotation. See [Manage Gateway-deployed AI artifacts in AI Workspace](https://wso2.com/agent-platform/docs/ai-workspace/next/sync-gateway-created-artifacts/).
+The gateway syncs the artifacts you deploy on it up to [Agent Control Plane](https://wso2.com/agent-platform/docs/agent-control-plane/next/overview/), the control plane for AI traffic across your organization. The `everything-mcp-v1.0` proxy you deployed above appears there without being re-declared, in the `default` project named in its `project-id` annotation. See [Manage Gateway-deployed AI artifacts in Agent Control Plane](https://wso2.com/agent-platform/docs/agent-control-plane/next/sync-gateway-created-artifacts/).
 
 ## Policies
 
@@ -89,7 +89,7 @@ The policies that authenticate callers, authorize individual tools, restrict and
 ## Next steps
 
 - Stop the sample MCP backend when you're done with it: `docker stop everything` and `docker rm everything`.
-- Govern this proxy alongside every other AI artifact you run: [AI Workspace overview](https://wso2.com/agent-platform/docs/ai-workspace/next/overview/)
+- Govern this proxy alongside every other AI artifact you run: [Agent Control Plane overview](https://wso2.com/agent-platform/docs/agent-control-plane/next/overview/)
 
 ## Related guides
 
