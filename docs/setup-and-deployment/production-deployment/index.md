@@ -30,7 +30,7 @@ A production AI Gateway deployment has three parts.
 | Gateway Runtime | Envoy plus the policy engine in one container. Routes traffic to LLM providers and MCP servers, and enforces guardrails, rate limits, and other policies. | Your cluster |
 | Database | The shared source of truth for artifacts, deployment state, and encrypted secrets across all controller replicas. | Managed service or your cluster |
 
-The gateway serves traffic on its own. Connecting it to [AI Workspace](https://wso2.com/agent-platform/docs/ai-workspace/1.0.0/overview/) adds central governance across every gateway you run, and is covered in [Connect to AI Workspace](control-plane-connection.md).
+The gateway serves traffic on its own. Connecting it to [Agent Control Plane](https://wso2.com/agent-platform/docs/agent-control-plane/1.0.0/overview/) adds central governance across every gateway you run, and is covered in [Connect to Agent Control Plane](control-plane-connection.md).
 
 ## Cluster topology
 
@@ -171,4 +171,4 @@ Work through these pages in order:
 3. [Resources and scaling](resources-and-scaling.md) — limits, anti-affinity, autoscaling, and disruption budgets
 4. [Tune the gateway for AI traffic](ai-workload-tuning.md) — streaming, large payloads, guardrails, and cost tracking
 5. [Deploy and verify](deploy-and-verify.mdx) — install the chart and route a live LLM request through it
-6. [Connect to AI Workspace](control-plane-connection.md) — central governance across gateways *(optional)*
+6. [Connect to Agent Control Plane](control-plane-connection.md) — central governance across gateways *(optional)*

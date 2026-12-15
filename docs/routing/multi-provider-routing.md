@@ -1002,7 +1002,7 @@ For automatic traffic distribution across models and providers, see:
 - [Model Round Robin](https://wso2.com/api-platform/policy-hub/policies/model-round-robin)
 - [Model Weighted Round Robin](https://wso2.com/api-platform/policy-hub/policies/model-weighted-round-robin)
 
-AWS Bedrock usage can also be evaluated by the [LLM Cost policy](https://wso2.com/agent-platform/docs/ai-workspace/1.0.0/policies/overview/#llm-cost).
+AWS Bedrock usage can also be evaluated by the [LLM Cost policy](https://wso2.com/agent-platform/docs/agent-control-plane/1.0.0/policies/overview/#llm-cost).
 
 ## Related topics
 
