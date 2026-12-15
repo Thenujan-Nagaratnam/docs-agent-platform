@@ -14,7 +14,7 @@ This guide walks you through creating a proxy and deploying it to a gateway.
 ## Prerequisites
 
 :::info[Before you begin]
-- Access to AI Workspace with **Admin** or **Developer** role
+- Access to Agent Control Plane with **Admin** or **Developer** role
 :::
 
 ## Create a new proxy
@@ -23,10 +23,10 @@ This guide walks you through creating a proxy and deploying it to a gateway.
 
 2. Click **+ Create MCP Proxy**.
 
-3. Provide the **MCP Server URL**, then click **Fetch Server Info**. AI Workspace connects to that URL and fetches the server information: the tools, resources, and prompts the server exposes, along with the MCP specification versions it reports.
+3. Provide the **MCP Server URL**, then click **Fetch Server Info**. Agent Control Plane connects to that URL and fetches the server information: the tools, resources, and prompts the server exposes, along with the MCP specification versions it reports.
 
     :::warning[Protected servers]
-    If the MCP server is protected with static credentials, provide them under **Advanced Configurations**. AI Workspace uses those credentials when it fetches the server information.
+    If the MCP server is protected with static credentials, provide them under **Advanced Configurations**. Agent Control Plane uses those credentials when it fetches the server information.
     :::
 
 4. Review what the server reported, shown beside the form in two sections:
@@ -47,7 +47,7 @@ This guide walks you through creating a proxy and deploying it to a gateway.
 
     4. **Context** (optional): Enter the context path (default: `/`). This is the base path for proxy endpoints (normalized with "/" prefix).
 
-    5. **Target** (required): The MCP server URL the gateway calls. AI Workspace fills this in from the URL you provided in the previous step.
+    5. **Target** (required): The MCP server URL the gateway calls. Agent Control Plane fills this in from the URL you provided in the previous step.
 
 7. Click **Create** to create and save the proxy.
 

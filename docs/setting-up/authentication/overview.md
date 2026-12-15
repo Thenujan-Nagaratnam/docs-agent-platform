@@ -1,13 +1,13 @@
 ---
-title: "Authentication in AI Workspace"
-description: "Understand the two ways users sign in to AI Workspace: file-based authentication for local use and an identity provider for production."
+title: "Authentication in Agent Control Plane"
+description: "Understand the two ways users sign in to Agent Control Plane: file-based authentication for local use and an identity provider for production."
 mdx:
   format: md
 ---
 
-# Authentication in AI Workspace
+# Authentication in Agent Control Plane
 
-AI Workspace and the Platform API read their settings from a single `config.toml` file. AI Workspace's `[ai_workspace.*]` tables and the Platform API's `[platform_api.*]` tables live side by side in it. Authentication is set independently in each service's table, though both must agree for a given mode to work end to end. A running instance uses one mode at a time.
+Agent Control Plane and the Platform API read their settings from a single `config.toml` file. Agent Control Plane's `[ai_workspace.*]` tables and the Platform API's `[platform_api.*]` tables live side by side in it. Authentication is set independently in each service's table, though both must agree for a given mode to work end to end. A running instance uses one mode at a time.
 
 | Mode | `[ai_workspace.auth] mode` | `[platform_api.auth] mode` | Best for |
 |------|------------------------------|-------------------------------|----------|
@@ -16,11 +16,11 @@ AI Workspace and the Platform API read their settings from a single `config.toml
 
 ## File-based authentication
 
-File-based authentication stores a list of users directly in the Platform API's configuration table. It requires no external identity provider, which makes it the default when you [get started with AI Workspace](../../getting-started.md) using Docker Compose.
+File-based authentication stores a list of users directly in the Platform API's configuration table. It requires no external identity provider, which makes it the default when you [get started with Agent Control Plane](../../getting-started.md) using Docker Compose.
 
-When `[ai_workspace.auth] mode = "basic"`, the AI Workspace login page renders a username and password form. The Platform API validates the credentials against a hashed user list defined in `[platform_api.auth.file.users]`:
+When `[ai_workspace.auth] mode = "basic"`, the Agent Control Plane login page renders a username and password form. The Platform API validates the credentials against a hashed user list defined in `[platform_api.auth.file.users]`:
 
-![AI Workspace file-based login window with Username and Password fields](../../img/ai-gateway/standalone-ai-workspace/authentication/filebased-login.png)
+![Agent Control Plane file-based login window with Username and Password fields](../../img/ai-gateway/standalone-ai-workspace/authentication/filebased-login.png)
 
 ```toml
 [platform_api.auth]
@@ -89,7 +89,7 @@ Because of these limitations, file-based authentication isn't suitable for produ
 
 ## Identity provider authentication
 
-For production, configure AI Workspace to delegate login to an identity provider (IdP) over OpenID Connect (OIDC). AI Workspace works with any OIDC-compliant IdP that meets these requirements:
+For production, configure Agent Control Plane to delegate login to an identity provider (IdP) over OpenID Connect (OIDC). Agent Control Plane works with any OIDC-compliant IdP that meets these requirements:
 
 | Requirement | Details |
 |-------------|---------|
@@ -97,10 +97,10 @@ For production, configure AI Workspace to delegate login to an identity provider
 | JSON Web Token (JWT) access tokens | Access tokens are JWTs, not opaque tokens |
 | JSON Web Key Set (JWKS) endpoint | The IdP exposes a JWKS endpoint so the Platform API can verify token signatures |
 | Custom claims | Tokens carry organization identity as custom claims (claim names are configurable) |
-| Confidential client | AI Workspace is registered as a confidential client with a client secret, not a public or single-page application client |
+| Confidential client | Agent Control Plane is registered as a confidential client with a client secret, not a public or single-page application client |
 
-[Connect an identity provider to AI Workspace](connect-an-identity-provider.md) covers the configuration for any such IdP. It walks through client registration, claim mappings, and the choice between scope and role authorization. Two guides apply those steps to a specific IdP: [Set up Asgardeo as your identity provider](asgardeo-setup.md) and [Set up Microsoft Entra ID as your identity provider](entra-id-setup.md).
+[Connect an identity provider to Agent Control Plane](connect-an-identity-provider.md) covers the configuration for any such IdP. It walks through client registration, claim mappings, and the choice between scope and role authorization. Two guides apply those steps to a specific IdP: [Set up Asgardeo as your identity provider](asgardeo-setup.md) and [Set up Microsoft Entra ID as your identity provider](entra-id-setup.md).
 
 ## Choosing a mode
 
-Use file-based authentication when you're trying out AI Workspace, running a demo, or don't yet have an identity provider available. Move to an identity provider before you deploy to a shared or production environment. Switch to one as well when you need multiple organizations, or want single sign-on with an existing identity system.
+Use file-based authentication when you're trying out Agent Control Plane, running a demo, or don't yet have an identity provider available. Move to an identity provider before you deploy to a shared or production environment. Switch to one as well when you need multiple organizations, or want single sign-on with an existing identity system.

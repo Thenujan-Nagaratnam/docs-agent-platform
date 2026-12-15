@@ -1,21 +1,21 @@
 ---
 title: "Insights"
-description: "Open your Moesif analytics workspace from the AI Workspace to view traffic, token usage, latency, and consumer behavior for your AI Gateways."
+description: "Open your Moesif analytics workspace from the Agent Control Plane to view traffic, token usage, latency, and consumer behavior for your AI Gateways."
 mdx:
   format: md
 ---
 
 # Insights
 
-The **Insights** page in the AI Workspace links to your [Moesif](https://www.moesif.com/) analytics workspace, where you can view traffic, token usage, latency, and consumer behavior for the requests flowing through your AI Gateways. Moesif is an AI-native API analytics platform.
+The **Insights** page in the Agent Control Plane links to your [Moesif](https://www.moesif.com/) analytics workspace, where you can view traffic, token usage, latency, and consumer behavior for the requests flowing through your AI Gateways. Moesif is an AI-native API analytics platform.
 
-AI Workspace doesn't embed or proxy Moesif content. The Insights page provides a button that opens your Moesif workspace in a new tab, and all analytics are viewed in Moesif itself.
+Agent Control Plane doesn't embed or proxy Moesif content. The Insights page provides a button that opens your Moesif workspace in a new tab, and all analytics are viewed in Moesif itself.
 
 ## How it works
 
 1. **Configure your AI Gateway** with a Moesif application ID (see [Enable Moesif on a gateway](#enable-moesif-on-a-gateway)). The gateway runtime publishes telemetry — requests, tokens, latency, and guardrail events — directly to Moesif.
-2. **Open Insights** in the AI Workspace left navigation menu, then click the button to open your Moesif workspace in a new tab.
-3. **View analytics** in Moesif. All data resides in Moesif, not in the AI Workspace.
+2. **Open Insights** in the Agent Control Plane left navigation menu, then click the button to open your Moesif workspace in a new tab.
+3. **View analytics** in Moesif. All data resides in Moesif, not in the Agent Control Plane.
 
 ## Enable Moesif on a gateway
 
@@ -27,7 +27,7 @@ When you set up the gateway, add the key to `api-platform.env`, the environment 
 MOESIF_KEY=<your-moesif-key>
 ```
 
-Once the key is set and the gateway is running, the gateway publishes events to Moesif automatically. No changes to the AI Workspace are required.
+Once the key is set and the gateway is running, the gateway publishes events to Moesif automatically. No changes to the Agent Control Plane are required.
 
 For the full gateway setup procedure, see [Set up an AI Gateway](ai-gateways/setting-up.mdx).
 

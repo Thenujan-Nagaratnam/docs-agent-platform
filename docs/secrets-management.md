@@ -1,13 +1,13 @@
 ---
 title: "Secrets management"
-description: "Store and manage encrypted secrets in AI Workspace and reference them securely in artifact configurations without exposing plaintext credentials."
+description: "Store and manage encrypted secrets in Agent Control Plane and reference them securely in artifact configurations without exposing plaintext credentials."
 mdx:
   format: md
 ---
 
 # Secrets management
 
-AI Workspace lets you store sensitive credentials as **secrets** and reference them securely in artifact configurations. Secrets are encrypted at rest using AES-GCM-256. Plaintext values are never written to the database and are **never returned in any API response**—not even the creation response.
+Agent Control Plane lets you store sensitive credentials as **secrets** and reference them securely in artifact configurations. Secrets are encrypted at rest using AES-GCM-256. Plaintext values are never written to the database and are **never returned in any API response**—not even the creation response.
 
 Use secrets to keep raw API keys, tokens, and passwords out of your artifact configurations. They apply to the following:
 
@@ -29,9 +29,9 @@ Secrets apply to artifact configurations only, and the gateway resolves the {% r
 3. When an artifact that contains a placeholder is deployed, the gateway resolves it with the decrypted value at runtime — the plaintext never appears in the control-plane database or configuration files.
 4. To rotate a credential, call `PUT /api/v0.9/secrets/{secretId}` with the new value. Because artifacts reference the secret by handle, no artifact changes or redeployment are required.
 
-## Automatic encryption in the AI Workspace UI
+## Automatic encryption in the Agent Control Plane UI
 
-When you create or update an **LLM Provider** or **MCP Proxy** through the AI Workspace UI and fill in an upstream API key or auth value, the UI automatically:
+When you create or update an **LLM Provider** or **MCP Proxy** through the Agent Control Plane UI and fill in an upstream API key or auth value, the UI automatically:
 
 1. Creates a secret via `POST /api/v0.9/secrets` using a deterministic handle derived from the resource ID (for example, `wso2-openai-provider-api-key`).
 2. Substitutes the credential with the {% raw %}`{{ secret "handle" }}`{% endraw %} placeholder before saving the resource.

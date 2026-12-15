@@ -93,7 +93,7 @@
             {
               "type": "doc",
               "id": "production/expose-the-workspace",
-              "label": "Expose AI Workspace"
+              "label": "Expose Agent Control Plane"
             },
             {
               "type": "doc",
@@ -246,8 +246,33 @@
       "items": [
         {
           "type": "doc",
+          "id": "agent-proxies/overview",
+          "label": "Overview"
+        },
+        {
+          "type": "doc",
           "id": "agent-proxies/quick-start-guide",
           "label": "Quick Start Guide"
+        },
+        {
+          "type": "doc",
+          "id": "agent-proxies/configure-proxy",
+          "label": "Configure Agent Proxy"
+        },
+        {
+          "type": "doc",
+          "id": "agent-proxies/agent-card",
+          "label": "Configure the Agent Card"
+        },
+        {
+          "type": "doc",
+          "id": "agent-proxies/apply-policies",
+          "label": "Apply Policies"
+        },
+        {
+          "type": "doc",
+          "id": "agent-proxies/manage-proxy",
+          "label": "Manage Agent Proxy"
         }
       ]
     },
@@ -406,6 +431,16 @@
               "type": "doc",
               "id": "platform-api/mcp-proxy-deployments",
               "label": "MCP Proxy Deployments"
+            },
+            {
+              "type": "doc",
+              "id": "platform-api/agent-proxies",
+              "label": "Agent Proxies"
+            },
+            {
+              "type": "doc",
+              "id": "platform-api/agent-proxy-deployments",
+              "label": "Agent Proxy Deployments"
             },
             {
               "type": "doc",

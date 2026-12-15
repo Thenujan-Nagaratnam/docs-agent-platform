@@ -1,6 +1,6 @@
-# AI Workspace next documentation
+# Agent Control Plane next documentation
 
-The AI Workspace next docs, on their own branch (`agent-control-plane-next`) of docs-agent-platform.
+The Agent Control Plane next docs, on their own branch (`agent-control-plane-next`) of docs-agent-platform.
 The content was converted from the MkDocs docs in
 [docs-api-platform](https://github.com/wso2/docs-api-platform) (`main`,
 `en/docs/ai-workspace/next/`) to Docusaurus. Only the syntax was converted;
@@ -16,5 +16,5 @@ the text is unchanged.
 ```
 npm ci
 npm run build        # fails on broken links
-npm run serve        # http://localhost:3000/agent-platform/docs/ai-workspace/next/
+npm run serve        # http://localhost:3000/agent-platform/docs/agent-control-plane/next/
 ```

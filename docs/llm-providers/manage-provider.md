@@ -11,7 +11,7 @@ After deploying your LLM provider, manage its configuration through the provider
 
 ## Access provider details
 
-1. Navigate to **AI Workspace** > **LLM Providers**.
+1. Navigate to **Agent Control Plane** > **LLM Providers**.
 
 2. Click a provider name to open its details page.
 
@@ -274,7 +274,7 @@ You can't delete a provider while an App LLM proxy uses it. Delete or reassign a
 
 **To delete:**
 
-1. Navigate to **AI Workspace** > **LLM Providers**
+1. Navigate to **Agent Control Plane** > **LLM Providers**
 2. Find the provider in the list
 3. Click the **Delete** icon
 4. Review the warning and confirm deletion

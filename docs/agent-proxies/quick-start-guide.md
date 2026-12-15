@@ -1,42 +1,42 @@
 ---
 title: "A2A agent proxy quick start guide"
-description: "Create an A2A agent proxy in AI Workspace, deploy it to an AI Gateway, invoke the agent over both A2A bindings, and secure it with an API key."
+description: "Create an A2A agent proxy in Agent Control Plane, deploy it to an AI Gateway, invoke the agent over both A2A bindings, and secure it with an API key."
 mdx:
   format: md
 ---
 
 # Quick start guide
 
-This guide puts an agent proxy between a sample Agent2Agent (A2A) agent and the agents that call it, so every call goes through the API Platform AI Gateway. You create, deploy, and secure the proxy from [AI Workspace](../overview.md), the control plane for AI traffic.
+This guide puts an agent proxy between a sample Agent2Agent (A2A) agent and the agents that call it, so every call goes through the API Platform AI Gateway. You create, deploy, and secure the proxy from [Agent Control Plane](../overview.md), the control plane for AI traffic.
 
 ## Prerequisites
 
-- Access to AI Workspace with the **Admin** or **Developer** role. See [Get started with AI Workspace](../getting-started.md).
-- An AI Gateway registered in AI Workspace and showing a status of **Active**. See [Set up an AI Gateway](../ai-gateways/setting-up.mdx) and [Install the gateway](https://wso2.com/agent-platform/docs/ai-gateway/next/setup-and-deployment/install-the-gateway/).
+- Access to Agent Control Plane with the **Admin** or **Developer** role. See [Get started with Agent Control Plane](../getting-started.md).
+- An AI Gateway registered in Agent Control Plane and showing a status of **Active**. See [Set up an AI Gateway](../ai-gateways/setting-up.mdx) and [Install the gateway](https://wso2.com/agent-platform/docs/ai-gateway/next/setup-and-deployment/install-the-gateway/).
 - `curl`, to call the agent from your terminal.
 
 The `curl` commands on this page use Bash syntax. On Windows, run them from Git Bash or Windows Subsystem for Linux (WSL). In PowerShell, use `curl.exe` instead of `curl`, and replace each line-ending `\` with a backtick (`` ` ``).
 
 ## Create the agent proxy
 
-First, create an agent proxy for a sample agent in AI Workspace.
+First, create an agent proxy for a sample agent in Agent Control Plane.
 
 1. Navigate to **Agents** > **Agent Proxies** in the left navigation menu.
-2. If AI Workspace asks for a project, select it and click **Go to Project Level**.
+2. If Agent Control Plane asks for a project, select it and click **Go to Project Level**.
 3. Click **Create Agent Proxy**.
 4. Click **Try with Sample Agent** to point the proxy at a public sample agent, so you don't need to run your own agent to follow along. The sample is a trip-planning agent that searches flights and hotels, books them, and plans itineraries.
 
-    AI Workspace fetches the agent's *Agent Card* and shows it next to the URL. Every A2A agent publishes an Agent Card, which lists its name, its skills, and the address to send messages to. Other agents read this card to learn how to call the agent.
+    Agent Control Plane fetches the agent's *Agent Card* and shows it next to the URL. Every A2A agent publishes an Agent Card, which lists its name, its skills, and the address to send messages to. Other agents read this card to learn how to call the agent.
 
     ![Create Agent Proxy page with the Try with Sample Agent link highlighted and the Trip Planning Agent's Agent Card shown](../img/ai-gateway/standalone-ai-workspace/agent-proxies/create-agent-proxy-sample-agent.png)
 
     :::note[Pointing at your own agent instead]
     Enter its base URL in the **Agent URL** field and click **Fetch Agent Info** instead of clicking **Try with Sample Agent**.
 
-    AI Workspace fetches the Agent Card from that URL, so the card appears only when AI Workspace can reach the agent. If it can't, you can still continue and create the proxy. Make sure the gateway can reach the agent's URL, because the gateway is what calls the agent.
+    Agent Control Plane fetches the Agent Card from that URL, so the card appears only when Agent Control Plane can reach the agent. If it can't, you can still continue and create the proxy. Make sure the gateway can reach the agent's URL, because the gateway is what calls the agent.
     :::
 
-5. Click **Next**, keep the details AI Workspace filled in from the Agent Card, and click **Create**.
+5. Click **Next**, keep the details Agent Control Plane filled in from the Agent Card, and click **Create**.
 
 ## Deploy the proxy to your gateway
 
@@ -141,7 +141,7 @@ So far, any agent that can reach your gateway can call the trip planner. Because
 7. Enter a **Key Name**, for example `quick-start-key`, and click **Generate**.
 
 :::danger[Copy the key]
-AI Workspace shows the key only once. Copy it before you close the dialog.
+Agent Control Plane shows the key only once. Copy it before you close the dialog.
 :::
 
 Export the key in your terminal:
