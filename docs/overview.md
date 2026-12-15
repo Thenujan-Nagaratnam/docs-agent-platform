@@ -19,7 +19,7 @@ A gateway for managing and securing AI traffic, including Large Language Model (
 You can run the AI Gateway in two ways:
 
 - **Standalone:** You configure LLM providers, LLM proxies, and MCP proxies through YAML files or the gateway's REST API. The gateway doesn't need a control plane.
-- **Connected to a control plane:** The gateway still runs in your infrastructure, and it receives artifacts from API Platform Cloud or WSO2 API Manager. To set up the connection, see [Connect to a control plane](deployment/production-deployment/control-plane-connection.md). AI Workspace works with AI Gateway 1.2.0 and later, so a 1.0.0 gateway can't register with it.
+- **Connected to a control plane:** The gateway still runs in your infrastructure, and it receives artifacts from API Platform Cloud or WSO2 API Manager. To set up the connection, see [Connect to a control plane](deployment/production-deployment/control-plane-connection.md). Agent Control Plane works with AI Gateway 1.2.0 and later, so a 1.0.0 gateway can't register with it.
 
 ## Key Concepts
 

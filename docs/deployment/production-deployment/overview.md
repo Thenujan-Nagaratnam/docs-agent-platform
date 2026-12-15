@@ -26,12 +26,12 @@ Three capabilities that a highly available deployment usually depends on arrive 
 
 - **An external database**, which lets several controller replicas share state. Added in AI Gateway 1.1.0 with PostgreSQL, extended in 1.2.0 with SQL Server.
 - **Horizontal Pod Autoscaler and Pod Disruption Budget support in the chart.** Added in the 1.1.x chart line.
-- **[AI Workspace](https://wso2.com/agent-platform/docs/ai-workspace/1.0.0/overview/) governance**, which works with gateway version 1.2 and above.
+- **[Agent Control Plane](https://wso2.com/agent-platform/docs/agent-control-plane/1.0.0/overview/) governance**, which works with gateway version 1.2 and above.
 
 Deploy the release that covers what you need:
 
 - For an external database, or for chart support for the Horizontal Pod Autoscaler and Pod Disruption Budget, deploy [AI Gateway 1.1.0](https://wso2.com/agent-platform/docs/ai-gateway/1.1.0/deployment/production-deployment/overview/) or later.
-- For SQL Server support or AI Workspace governance, deploy [AI Gateway 1.2.0](https://wso2.com/agent-platform/docs/ai-gateway/1.2.0/setup-and-deployment/production-deployment/).
+- For SQL Server support or Agent Control Plane governance, deploy [AI Gateway 1.2.0](https://wso2.com/agent-platform/docs/ai-gateway/1.2.0/setup-and-deployment/production-deployment/).
 :::
 
 ## What you deploy

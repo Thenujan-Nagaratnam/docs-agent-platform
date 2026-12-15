@@ -1,6 +1,6 @@
 ---
 title: "Connect to a Control Plane"
-description: "Connect an AI Gateway 1.0.0 deployment to a WSO2 APIM or API Platform Cloud control plane, and what to know about AI Workspace version requirements."
+description: "Connect an AI Gateway 1.0.0 deployment to a WSO2 APIM or API Platform Cloud control plane, and what to know about Agent Control Plane version requirements."
 mdx:
   format: md
 ---
@@ -13,8 +13,8 @@ This step is optional. The gateway routes large language model (LLM) and Model C
 
 A control plane connection gives the gateway a central place to receive artifacts from and report state to. AI Gateway 1.0.0 connects over a persistent WebSocket connection. It supports a [WSO2 API Manager (APIM) control plane](https://apim.docs.wso2.com/en/latest/api-gateway/platform-gateway/getting-started/) and an [API Platform Cloud control plane](https://wso2.com/api-platform/docs/cloud/api-platform-gateway/getting-started/).
 
-:::info[AI Workspace needs AI Gateway 1.2.0]
-[AI Workspace](https://wso2.com/agent-platform/docs/ai-workspace/1.0.0/overview/) is the control plane for governing LLM providers, App LLM proxies, MCP proxies, and AI policies across an organization. It works with gateway version 1.2 and above. A 1.0.0 gateway cannot register with it. To govern this gateway from AI Workspace, upgrade to [AI Gateway 1.2.0](https://wso2.com/agent-platform/docs/ai-gateway/1.2.0/setup-and-deployment/production-deployment/control-plane-connection/) first.
+:::info[Agent Control Plane needs AI Gateway 1.2.0]
+[Agent Control Plane](https://wso2.com/agent-platform/docs/agent-control-plane/1.0.0/overview/) is the control plane for governing LLM providers, App LLM proxies, MCP proxies, and AI policies across an organization. It works with gateway version 1.2 and above. A 1.0.0 gateway cannot register with it. To govern this gateway from Agent Control Plane, upgrade to [AI Gateway 1.2.0](https://wso2.com/agent-platform/docs/ai-gateway/1.2.0/setup-and-deployment/production-deployment/control-plane-connection/) first.
 :::
 
 ## Step 1: Store the registration token in a Secret
