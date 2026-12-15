@@ -1,6 +1,6 @@
 ---
 title: "Run in high availability"
-description: "Scale AI Workspace and the Platform API beyond one instance: move to a shared database, add replicas, keep sessions working with affinity, and survive node and host failures."
+description: "Scale Agent Control Plane and the Platform API beyond one instance: move to a shared database, add replicas, keep sessions working with affinity, and survive node and host failures."
 mdx:
   format: md
 ---
@@ -16,13 +16,13 @@ Work through the steps in order. Adding replicas before moving off SQLite corrup
 | Service | Holds state? | What lets it scale |
 |---------|--------------|--------------------|
 | Platform API | Yes, in its database | A shared PostgreSQL or SQL Server instance, instead of the SQLite file |
-| AI Workspace | Yes, in memory: user sessions | Session affinity, so each user keeps reaching the instance holding their session |
+| Agent Control Plane | Yes, in memory: user sessions | Session affinity, so each user keeps reaching the instance holding their session |
 
 The Platform API coordinates across replicas through an event table in the shared database. Each replica polls it, so a change one replica makes reaches the others without direct communication between them.
 
 The following diagram shows the resulting topology, with both services replicated behind ClusterIP Services, an ingress in front, and the shared database behind:
 
-![Two AI Workspace pods and two Platform API pods behind ClusterIP Services, with an ingress in front and a shared database behind](../img/ai-gateway/standalone-ai-workspace/production/kubernetes-high-availability.png)
+![Two Agent Control Plane pods and two Platform API pods behind ClusterIP Services, with an ingress in front and a shared database behind](../img/ai-gateway/standalone-ai-workspace/production/kubernetes-high-availability.png)
 
 ## Step 1: Move to a shared database
 
@@ -66,7 +66,7 @@ For the configuration on each platform, see [Deploy on VMs](deploy-on-vms.md#ha-
 
 ## Step 6: Tune the health probes
 
-Both services answer a health endpoint: `/healthz` for AI Workspace, `/health` for the Platform API. The chart defaults suit a fast start. If your first start is slow, such as during a large schema migration, add a startup probe rather than lengthening the liveness delay. A startup probe gives the process time to come up without weakening the liveness check afterward.
+Both services answer a health endpoint: `/healthz` for Agent Control Plane, `/health` for the Platform API. The chart defaults suit a fast start. If your first start is slow, such as during a large schema migration, add a startup probe rather than lengthening the liveness delay. A startup probe gives the process time to come up without weakening the liveness check afterward.
 
 For the configuration on each platform, see [Deploy on VMs](deploy-on-vms.md#ha-step-6-tune-the-health-probes), [Deploy on Kubernetes](deploy-on-kubernetes.md#ha-step-6-tune-the-health-probes), and [Deploy on OpenShift](openshift.mdx#openshift-ha-step-6-tune-the-health-probes).
 
@@ -79,5 +79,5 @@ For the configuration on each platform, see [Deploy on VMs](deploy-on-vms.md#ha-
 ## Related
 
 - [Connect a database to the Platform API](../setting-up/database.mdx): the shared database this page depends on
-- [Expose AI Workspace](expose-the-workspace.md): the ingress that carries the affinity settings
+- [Expose Agent Control Plane](expose-the-workspace.md): the ingress that carries the affinity settings
 - [Operate the deployment](operate.md): rolling upgrades across replicas

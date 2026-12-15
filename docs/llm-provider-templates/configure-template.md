@@ -1,6 +1,6 @@
 ---
 title: "Configure an LLM provider template"
-description: "Create a custom LLM provider template in AI Workspace, configure its connection and token mappings, version it, and deploy it to a gateway."
+description: "Create a custom LLM provider template in Agent Control Plane, configure its connection and token mappings, version it, and deploy it to a gateway."
 mdx:
   format: md
 ---
@@ -17,7 +17,7 @@ When the built-in templates don't cover the upstream large language model (LLM) 
 
 ## Create a custom template
 
-1. Navigate to **AI Workspace** > **Settings** > **LLM Provider Templates**.
+1. Navigate to **Agent Control Plane** > **Settings** > **LLM Provider Templates**.
 2. Click **Create**.
 3. Enter the relevant details, including the template **name** and the upstream **endpoint URL** (for example, `https://api.example.com`).
 4. Click **Create**.

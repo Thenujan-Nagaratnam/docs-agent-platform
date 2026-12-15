@@ -1,6 +1,6 @@
 ---
 title: "LLM provider templates overview"
-description: "Learn how LLM provider templates capture endpoint, authentication, OpenAPI, and token mapping configuration as reusable blueprints for creating LLM providers in AI Workspace."
+description: "Learn how LLM provider templates capture endpoint, authentication, OpenAPI, and token mapping configuration as reusable blueprints for creating LLM providers in Agent Control Plane."
 mdx:
   format: md
 ---
@@ -25,7 +25,7 @@ Once a template holds this configuration, you can create any number of [LLM prov
 
 ## View templates
 
-1. Navigate to **AI Workspace** in your API Platform dashboard.
+1. Navigate to **Agent Control Plane** in your API Platform dashboard.
 2. Go to **Settings** > **LLM Provider Templates**.
 
 Custom and built-in templates appear in separate sections, and each template card shows its most recent version. Disabled templates appear dimmed.

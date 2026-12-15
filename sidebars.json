@@ -93,7 +93,7 @@
             {
               "type": "doc",
               "id": "production/expose-the-workspace",
-              "label": "Expose AI Workspace"
+              "label": "Expose Agent Control Plane"
             },
             {
               "type": "doc",

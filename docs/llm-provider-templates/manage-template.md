@@ -1,6 +1,6 @@
 ---
 title: "Manage an LLM provider template"
-description: "Use an LLM provider template to create a provider, and edit, enable/disable, or delete template versions in AI Workspace."
+description: "Use an LLM provider template to create a provider, and edit, enable/disable, or delete template versions in Agent Control Plane."
 mdx:
   format: md
 ---

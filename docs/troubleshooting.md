@@ -1,13 +1,13 @@
 ---
-title: "Troubleshoot AI Workspace"
-description: "Fixes for common AI Workspace problems: a gateway that stays Inactive, or a chat completion request that returns 401 or 403."
+title: "Troubleshoot Agent Control Plane"
+description: "Fixes for common Agent Control Plane problems: a gateway that stays Inactive, or a chat completion request that returns 401 or 403."
 mdx:
   format: md
 ---
 
-# Troubleshoot AI Workspace
+# Troubleshoot Agent Control Plane
 
-This page covers the problems you're most likely to encounter while setting up AI Workspace and an AI Gateway. For the setup steps these fixes assume, see [Get started with AI Workspace](getting-started.md). For background, see [AI Workspace overview](overview.md) and [AI Workspace configuration and environment interpolation](setting-up/configuration.md).
+This page covers the problems you're most likely to encounter while setting up Agent Control Plane and an AI Gateway. For the setup steps these fixes assume, see [Get started with Agent Control Plane](getting-started.md). For background, see [Agent Control Plane overview](overview.md) and [Agent Control Plane configuration and environment interpolation](setting-up/configuration.md).
 
 ## The AI Gateway stays Inactive after you start it
 
@@ -19,4 +19,4 @@ Check that:
 
 ## A chat completion request returns `401` or `403`
 
-Confirm you're sending the generated inbound API key in the header your provider's **Security** tab configures (`X-API-Key` by default), not your AI Workspace sign-in session. These authenticate two different things: one signs you in to AI Workspace; the other authenticates an application to the gateway.
+Confirm you're sending the generated inbound API key in the header your provider's **Security** tab configures (`X-API-Key` by default), not your Agent Control Plane sign-in session. These authenticate two different things: one signs you in to Agent Control Plane; the other authenticates an application to the gateway.

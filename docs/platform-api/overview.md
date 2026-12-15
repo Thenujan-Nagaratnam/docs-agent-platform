@@ -1,6 +1,6 @@
 ---
 title: "Platform API"
-description: "Overview of the WSO2 API Platform Platform API for managing AI Workspace gateways, LLM providers, proxies, applications, and secrets."
+description: "Overview of the WSO2 API Platform Platform API for managing Agent Control Plane gateways, LLM providers, proxies, applications, and secrets."
 mdx:
   format: md
 ---

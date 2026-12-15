@@ -1,10 +1,10 @@
 // @ts-check
-// AI Workspace 1.0.0 documentation, built on its own from this branch.
+// Agent Control Plane 1.0.0 documentation, built on its own from this branch.
 import {themes as prismThemes} from 'prism-react-renderer';
 
 /** @type {import('@docusaurus/types').Config} */
 const config = {
-  title: 'AI Workspace 1.0.0 Documentation',
+  title: 'Agent Control Plane 1.0.0 Documentation',
   favicon: 'img/favicon.ico',
 
   future: {
@@ -14,7 +14,7 @@ const config = {
 
   url: 'https://wso2.com',
   // Override with BASE_URL to build for another environment.
-  baseUrl: process.env.BASE_URL || '/agent-platform/docs/ai-workspace/1.0.0/',
+  baseUrl: process.env.BASE_URL || '/agent-platform/docs/agent-control-plane/1.0.0/',
 
   organizationName: 'wso2',
   projectName: 'docs-agent-platform',
@@ -58,7 +58,7 @@ const config = {
         },
       },
       navbar: {
-        title: 'AI Workspace 1.0.0',
+        title: 'Agent Control Plane 1.0.0',
         logo: {
           alt: 'WSO2 Agent Manager',
           src: 'img/WSO2 Agent Manager Logo_Black.svg',

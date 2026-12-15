@@ -1,13 +1,13 @@
 ---
 title: "Operate the deployment"
-description: "Run AI Workspace day to day: structured logs, health signals and alerts, tested backups, and an upgrade path with a rollback behind it."
+description: "Run Agent Control Plane day to day: structured logs, health signals and alerts, tested backups, and an upgrade path with a rollback behind it."
 mdx:
   format: md
 ---
 
 # Operate the deployment
 
-Once AI Workspace is serving traffic, three things keep it that way: logs you can search, backups that restore, and an upgrade you can undo.
+Once Agent Control Plane is serving traffic, three things keep it that way: logs you can search, backups that restore, and an upgrade you can undo.
 
 ## Step 1: Emit structured logs
 
@@ -19,7 +19,7 @@ Keep the level at `info` in production. `debug` is verbose enough to affect thro
 
 ## Step 2: Watch the right signals
 
-Both services answer a health endpoint that doesn't require authentication: `/healthz` on AI Workspace and `/health` on the Platform API. Everything else comes from logs and from your platform's own metrics.
+Both services answer a health endpoint that doesn't require authentication: `/healthz` on Agent Control Plane and `/health` on the Platform API. Everything else comes from logs and from your platform's own metrics.
 
 Alert on these:
 
